@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/kanban-board/static/css/main.7b84bc03.css",
+    "main.js": "/kanban-board/static/js/main.ecdd1bac.js",
+    "index.html": "/kanban-board/index.html",
+    "main.7b84bc03.css.map": "/kanban-board/static/css/main.7b84bc03.css.map",
+    "main.ecdd1bac.js.map": "/kanban-board/static/js/main.ecdd1bac.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7b84bc03.css",
+    "static/js/main.ecdd1bac.js"
+  ]
+}
